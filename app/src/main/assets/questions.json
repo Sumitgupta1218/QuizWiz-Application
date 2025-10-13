@@ -1,0 +1,455 @@
+{
+  "questions": [
+    {
+      "question": "A ____ is a small window that appears in front of the current Activity?",
+      "options": ["Window", "Dialog", "DatePicker", "None of the given options"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which of the following is NOT a state in the lifecycle of a service?",
+      "options": ["Destroyed", "Paused", "Running", "Starting"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "_______ is the interconnection of uniquely identifiable embedded computing devices within the existing Internet infrastructure.?",
+      "options": ["cSensors", "Eco System", "Widgets", "IoT"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "which file, permissions are set in Android?",
+      "options": ["bin", "src", "AndroidManifest.xml", "None of the given options"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "What is a correct statement about an XML layout file?",
+      "options": ["A file used to draw the content of an Activity", "A file that contains a single activity widget", "A file that contains all application permission information", "A layout PNG image file"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "Which among the following doesn’t have a visual user interface?",
+      "options": ["Mobile app", "Service", "Activity", "Application"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "The Log class supports which log types?",
+      "options": ["Error", "Warning", "Debug", "All of the given options"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "What is broadcast receiver in android?",
+      "options": ["It will do background functionalities as services", "It will pass the data between activities", "None of the given options", "It will react on broadcast announcements"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "Hybrid Applications does not have following feature?",
+      "options": ["No Leverage of hardware features", "High performance", "Multiple platforms supported", "Rich user experience"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "Native Applications are developed using _____ of device.?",
+      "options": ["Accessories", "None of the given options", "JDK", "SDK"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "Which data structure uses LIFO order?",
+      "options": ["Queue", "Array", "Stack", "Linked List"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Which of the following is not a type of Operating System?",
+      "options": ["Batch OS", "Time-sharing OS", "Mobile OS", "Compiler OS"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "Which SQL command is used to remove a table from a database?",
+      "options": ["DELETE", "DROP", "REMOVE", "ERASE"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "What does the OS use to manage hardware and software resources?",
+      "options": ["Process", "Kernel", "Thread", "Driver"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which layer of the OSI model handles error detection?",
+      "options": ["Network", "Transport", "Session", "Data Link"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "Which algorithm is used to find the shortest path in a graph?",
+      "options": ["Bubble Sort", "Dijkstra’s Algorithm", "DFS", "BFS"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "In DBMS, which key uniquely identifies a record?",
+      "options": ["Foreign Key", "Secondary Key", "Primary Key", "Candidate Key"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Which of these is not a characteristic of OOP?",
+      "options": ["Encapsulation", "Polymorphism", "Inheritance", "Compilation"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "Which protocol is used to send emails?",
+      "options": ["SMTP", "FTP", "HTTP", "SNMP"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "Which sorting algorithm has the best average-case time complexity?",
+      "options": ["Bubble Sort", "Selection Sort", "Merge Sort", "Insertion Sort"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Deadlock can be prevented by:",
+      "options": ["Resource allocation", "Mutual exclusion", "Eliminating hold and wait", "Context switching"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "A constructor in Java is used to:",
+      "options": ["Create objects", "Initialize objects", "Destroy objects", "Inherit classes"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "In software engineering, SRS stands for:",
+      "options": ["Software Resource System", "Software Requirement Specification", "System Resource Specification", "Software Request Service"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which of the following is a NoSQL database?",
+      "options": ["MySQL", "MongoDB", "Oracle", "PostgreSQL"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which of these is not a type of testing in SDLC?",
+      "options": ["Unit Testing", "Integration Testing", "Thread Testing", "System Testing"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Which type of memory is non-volatile?",
+      "options": ["RAM", "Cache", "Register", "ROM"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "What is the purpose of DNS in networking?",
+      "options": ["Transfer files", "Assign IP addresses", "Resolve domain names to IP", "Encrypt data"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Which data structure is used in recursion?",
+      "options": ["Queue", "Tree", "Stack", "Graph"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Which language is used for AI programming?",
+      "options": ["C", "Python", "Assembly", "HTML"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "What does HTTP stand for?",
+      "options": ["HyperText Transfer Protocol", "High Text Transfer Protocol", "Hyper Terminal Transfer Protocol", "None of the above"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "Which device operates at the data link layer?",
+      "options": ["Switch", "Router", "Hub", "Modem"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "In DBMS, normalization is used to:",
+      "options": ["Increase redundancy", "Remove anomalies", "Add attributes", "Merge tables"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which of the following is a dynamic data structure?",
+      "options": ["Array", "Linked List", "Structure", "Enum"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "TCP is a:",
+      "options": ["Connection-oriented protocol", "Connectionless protocol", "Routing protocol", "Security protocol"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "What is the time complexity of binary search?",
+      "options": ["O(n)", "O(log n)", "O(n log n)", "O(n^2)"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which of these is not a component of a computer system?",
+      "options": ["Hardware", "Software", "User", "Browser"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "Which OS is open source?",
+      "options": ["Windows", "macOS", "Linux", "DOS"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "What does JVM stand for?",
+      "options": ["Java Visual Machine", "Java Virtual Machine", "Just Virtual Machine", "Joint Virtual Module"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which of these is not a loop in C?",
+      "options": ["for", "while", "loop", "do-while"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Firewall is used to:",
+      "options": ["Optimize speed", "Prevent unauthorized access", "Compile code", "Scan for viruses"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which of the following is not a programming paradigm?",
+      "options": ["Object-oriented", "Procedural", "Functional", "Relational"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "Which logic gate gives a high output only when both inputs are high?",
+      "options": ["AND", "OR", "XOR", "NAND"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "What is the primary goal of operating system scheduling?",
+      "options": ["Improve storage", "Enhance CPU utilization", "Increase cost", "None"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "In DFD, which symbol represents a process?",
+      "options": ["Circle", "Arrow", "Rectangle", "Square"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "The main component of a compiler is:",
+      "options": ["Interpreter", "Linker", "Parser", "Loader"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "What is the worst-case time complexity of quicksort?",
+      "options": ["O(n log n)", "O(n²)", "O(n)", "O(log n)"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which of the following is used to avoid deadlock by resource ordering?",
+      "options": ["Banker’s algorithm", "Request postponement", "Mutex", "Resource allocation graph"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "In computer networks, what does MAC stand for?",
+      "options": ["Media Access Control", "Micro Access Control", "Machine Address Code", "Multiplexed Access Control"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "Which language is primarily used for system programming?",
+      "options": ["Python", "Java", "C", "HTML"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Which of these is a stable sort algorithm?",
+      "options": ["Quick Sort", "Heap Sort", "Merge Sort", "Selection Sort"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "What does ACID in database systems stand for?",
+      "options": ["Atomicity, Consistency, Isolation, Durability", "Accuracy, Consistency, Integrity, Durability", "Atomicity, Consistency, Indexing, Durability", "Atomicity, Concurrency, Isolation, Durability"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "Which of the following is a space complexity class?",
+      "options": ["P", "NP", "PSPACE", "EXE"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Which protocol is used for secure web browsing?",
+      "options": ["HTTP", "FTP", "HTTPS", "SMTP"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Which of these is used to find strongly connected components in graph?",
+      "options": ["Dijkstra’s algorithm", "Kruskal’s algorithm", "Kosaraju’s algorithm", "Prim’s algorithm"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "In OOP, what is method overloading?",
+      "options": ["Same method name with different parameters", "Same method name with same parameters", "Different method name with same parameters", "Methods in different classes"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "Which of the following is not a relational algebra operation?",
+      "options": ["Union", "Join", "Select", "Compile"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "What is paging in OS?",
+      "options": ["Technique for organizing processes", "Memory management scheme that eliminates fragmentation", "File storage method", "Network routing technique"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which of the following is used to resolve collisions in a hash table?",
+      "options": ["Rehashing", "Separation chaining", "Open addressing", "All of the above"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "What is a race condition?",
+      "options": ["When two threads access shared data at the same time", "Deadlock situation", "Memory leak issue", "None of the above"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "Which of these is not a layer in TCP/IP model?",
+      "options": ["Application", "Presentation", "Network", "Link"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which sorting algorithm partitions the array around a pivot?",
+      "options": ["Insertion Sort", "Merge Sort", "Quick Sort", "Bubble Sort"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Which of the following is not a design pattern?",
+      "options": ["Factory", "Singleton", "Pyramid", "Observer"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "What is tail recursion?",
+      "options": ["Recursion where last step is a call to itself", "Recursion with two recursive calls", "Recursion that returns void", "None"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "Which of the following is a linear data structure?",
+      "options": ["Tree", "Graph", "Queue", "Heap"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "What is fragmentation in memory allocation?",
+      "options": ["Unused memory spaces between allocated memory blocks", "Over allocation", "Under allocation", "Memory leak"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "Which command is used to add a new table in SQL?",
+      "options": ["CREATE TABLE", "ADD TABLE", "MAKE TABLE", "INSERT TABLE"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "Which of the following is not true about recursion?",
+      "options": ["Uses stack", "Must have a base case", "Always more efficient than iteration", "Can lead to stack overflow"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Which among the following is not a scheduling algorithm in OS?",
+      "options": ["FCFS", "SJF", "RR", "LRU"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "In relational DB, what is foreign key used for?",
+      "options": ["To uniquely identify rows", "To enforce referential integrity between two tables", "To speed up search", "To store large objects"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which type of graph is one in which edges have directions?",
+      "options": ["Undirected graph", "Directed graph", "Weighted graph", "Complete graph"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which of these is not a characteristic of software quality?",
+      "options": ["Reliability", "Maintainability", "Tangibility", "Usability"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Which computing paradigm allows computation to be distributed over multiple machines?",
+      "options": ["Parallel computing", "Distributed computing", "Embedded computing", "Centralized computing"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which of the following is used in NoSQL databases to store data?",
+      "options": ["Tables", "Documents", "Rows & Columns", "Relations"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which of the following describes the relationship between classes and objects?",
+      "options": ["A class is an instance of an object", "An object is an instance of a class", "They are the same", "None of the above"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which of the following is not part of the water‑fall model?",
+      "options": ["Requirement analysis", "Design", "Implementation", "Feedback iteration"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "What is normalization’s first normal form (1NF)?",
+      "options": ["Each column has atomic values", "No functional dependencies", "Every non-key attribute depends on the key", "All above"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "Which of the following is a greedy algorithm example?",
+      "options": ["Kruskal’s algorithm", "Merge Sort", "Quick Sort", "Binary Search"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "What is pipelining in CPU architecture?",
+      "options": ["Executing multiple instructions in parallel", "Executing pipeline flush", "Storing instructions", "Reordering instructions"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "Which of these is not a valid attribute in HTML?",
+      "options": ["src", "alt", "href", "className"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "What does DNS use to resolve domain names?",
+      "options": ["ARP", "IP address", "Name servers", "MAC address"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "What is encapsulation in OOP?",
+      "options": ["Hiding internal details and exposing only necessary parts", "Child class inheriting base class", "Same method name different parameters", "Overriding methods"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "Which of the following is not a version control system?",
+      "options": ["Git", "SVN", "Mercurial", "Oracle"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "In graph theory, what is a spanning tree?",
+      "options": ["A tree that covers all vertices", "A cycle covering all edges", "Graph with minimal edges", "Graph with maximal edges"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "Which of these is not a complexity class?",
+      "options": ["NP", "P", "K", "PSPACE"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Which structure is used in breadth-first search (BFS)?",
+      "options": ["Stack", "Queue", "Heap", "Tree"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which of these is not a feature of Agile methodology?",
+      "options": ["Iterative development", "Strict planning ahead", "Customer collaboration", "Responding to change"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which of the following is not a logical operator in C?",
+      "options": ["&&", "||", "!", "^^"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "Which component resolves domain names to IP addresses in networking?",
+      "options": ["DHCP server", "DNS server", "Router", "Switch"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which of the following is not true about a kernel in OS?",
+      "options": ["Manages processes", "Manages memory", "Manages user interfaces directly", "Manages I/O devices"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Which data structure is optimal for undo‑redo operations?",
+      "options": ["Queue", "Stack", "Linked List", "Array"],
+      "correctAnswer": 1
+    }
+
+  ]
+}

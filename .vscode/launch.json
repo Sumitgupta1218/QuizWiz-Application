@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Build Debug APK",
+            "type": "node",
+            "request": "launch",
+            "program": "${workspaceFolder}/gradlew.bat",
+            "args": ["assembleDebug"],
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}
