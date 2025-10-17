@@ -449,7 +449,256 @@
       "question": "Which data structure is optimal for undo‑redo operations?",
       "options": ["Queue", "Stack", "Linked List", "Array"],
       "correctAnswer": 1
+    },
+    {
+      "question": "Which of the following scheduling algorithms is preemptive?",
+      "options": ["FCFS", "SJF", "Round Robin", "None"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Which HTML tag is used to define an internal style sheet?",
+      "options": ["<script>", "<style>", "<css>", "<link>"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "In C, which operator is used to allocate memory dynamically?",
+      "options": ["malloc", "alloc", "new", "memory"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "What is the default port number for HTTPS?",
+      "options": ["80", "21", "443", "8080"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Which of the following is NOT an access modifier in Java?",
+      "options": ["public", "private", "protected", "friendly"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "Which data structure is used in depth-first search (DFS)?",
+      "options": ["Queue", "Stack", "Heap", "Tree"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which type of language is Python?",
+      "options": ["Compiled", "Interpreted", "Both", "None"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which of the following is not a component of an ER diagram?",
+      "options": ["Entities", "Attributes", "Relationships", "Processes"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "What does the ‘this’ keyword refer to in Java?",
+      "options": ["Current class", "Parent class", "Child class", "None"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "Which of the following is an example of a real-time OS?",
+      "options": ["Linux", "Windows", "VxWorks", "Ubuntu"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Which one is used to create a thread in Java?",
+      "options": ["Runnable", "Thread", "Both A and B", "None"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Which protocol is used to transfer files between systems?",
+      "options": ["FTP", "SMTP", "HTTP", "DNS"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "Which keyword is used to inherit a class in C++?",
+      "options": ["this", "extends", "inherits", "public"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "Which normalization form removes transitive dependency?",
+      "options": ["1NF", "2NF", "3NF", "BCNF"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "In TCP/IP, which layer handles host-to-host communication?",
+      "options": ["Application", "Network", "Transport", "Link"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Which method is called when an applet is terminated?",
+      "options": ["start()", "stop()", "destroy()", "init()"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Which logic gate has output high only when inputs are different?",
+      "options": ["XOR", "AND", "OR", "NAND"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "What does the MVC pattern stand for?",
+      "options": ["Model-View-Controller", "Main-View-Code", "Model-Validate-Connect", "Module-View-Class"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "Which of these is used for version control?",
+      "options": ["Git", "Python", "MongoDB", "Docker"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "Which command is used to check the connectivity to another system?",
+      "options": ["ping", "ipconfig", "netstat", "tracert"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "Which one is NOT a layer in OSI model?",
+      "options": ["Physical", "Data Link", "Internet", "Session"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Which Java collection stores elements in key-value pairs?",
+      "options": ["List", "Set", "Map", "Queue"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Which notation is used to represent time complexity?",
+      "options": ["Lambda", "Theta", "Alpha", "Omega"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which of the following is a static data structure?",
+      "options": ["Array", "Linked List", "Tree", "Graph"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "What is the time complexity of linear search?",
+      "options": ["O(log n)", "O(n)", "O(n^2)", "O(1)"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which of the following is used to declare a constant in Java?",
+      "options": ["const", "constant", "final", "static"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Which device breaks the network into segments?",
+      "options": ["Switch", "Router", "Hub", "Repeater"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which of the following is NOT a cyber attack?",
+      "options": ["Phishing", "SQL Injection", "DDoS", "Indexing"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "Which tool is used for code compilation in Java?",
+      "options": ["javac", "java", "jvm", "javadoc"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "Which of the following algorithms is not divide and conquer?",
+      "options": ["Merge Sort", "Binary Search", "Quick Sort", "Bubble Sort"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "Which statement is used to exit a loop in C?",
+      "options": ["exit", "quit", "break", "continue"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Which data structure is best for implementing LRU cache?",
+      "options": ["Array", "Stack", "Queue", "HashMap + LinkedList"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "Which of the following is a Python web framework?",
+      "options": ["Spring", "Django", "Laravel", "Rails"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which protocol provides error checking in the network?",
+      "options": ["UDP", "TCP", "IP", "FTP"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which of these is a non-linear data structure?",
+      "options": ["Stack", "Queue", "Array", "Tree"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "In AI, which algorithm is used for informed search?",
+      "options": ["DFS", "BFS", "A*", "Uniform Cost Search"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Which tag is used to create a hyperlink in HTML?",
+      "options": ["<link>", "<a>", "<href>", "<hyperlink>"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "In software engineering, UML stands for:",
+      "options": ["Unified Modeling Language", "Universal Machine Logic", "User Model Layer", "Unified Method Language"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "Which of the following is not a valid SQL clause?",
+      "options": ["WHERE", "ORDER BY", "GROUP BY", "SORT BY"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "Which system call is used to create a new process in Unix?",
+      "options": ["create()", "start()", "fork()", "exec()"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Which HTML element is used to display a numbered list?",
+      "options": ["<ul>", "<ol>", "<dl>", "<li>"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which one is used for memory management in OS?",
+      "options": ["Paging", "Routing", "Indexing", "Spooling"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "Which of the following is used to reduce disk I/O in DBMS?",
+      "options": ["Indexing", "Hashing", "Buffering", "All of the above"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "Which of the following is a feature of cloud computing?",
+      "options": ["Scalability", "Manual provisioning", "Limited access", "Fixed cost"],
+      "correctAnswer": 0
+    },
+    {
+      "question": "Which command shows current directory in Linux?",
+      "options": ["ls", "cd", "pwd", "dir"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Which Java keyword prevents method overriding?",
+      "options": ["static", "abstract", "private", "final"],
+      "correctAnswer": 3
+    },
+    {
+      "question": "Which HTTP method is used to send data to the server?",
+      "options": ["GET", "POST", "PUT", "FETCH"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which of the following is NOT a feature of OOP?",
+      "options": ["Encapsulation", "Abstraction", "Recursion", "Inheritance"],
+      "correctAnswer": 2
+    },
+    {
+      "question": "In C, which header file is used for input/output?",
+      "options": ["conio.h", "stdio.h", "stdlib.h", "math.h"],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which of these algorithms is used in compiler optimization?",
+      "options": ["Dead code elimination", "Greedy method", "Brute force", "Hashing"],
+      "correctAnswer": 0
     }
-
   ]
 }
